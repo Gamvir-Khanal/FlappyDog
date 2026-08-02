@@ -1,16 +1,41 @@
-# flap_shishimaru
+# 🐶 FlappyDog
 
-A new Flutter project.
+**FlappyDog** is a fun 2D endless arcade game built with **Flutter, Dart, and the Flame game engine**, inspired by the classic Flappy Bird. The player controls a flying dog and must navigate through obstacles without colliding with them while trying to achieve the highest possible score.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+- 🐶 Custom flying dog character
+- 🎮 Simple tap-based controls
+- 🏆 Real-time score tracking
+- ⭐ Best score tracking
+- 🚧 Moving obstacles
+- 💥 Collision detection
+- 🎮 Game-over system
+- 🔄 Quick restart functionality
+- 🎨 Custom game environment and UI
+- ⚡ Smooth gameplay powered by the Flame engine
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Flutter**
+- **Dart**
+- **Flame Game Engine**
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 How It Works
+
+1. Start the game.
+2. Tap the screen to make the dog fly upward.
+3. Navigate the dog through the obstacles.
+4. Avoid collisions and continue flying.
+5. Earn points by successfully passing obstacles.
+6. Try to beat your best score.
+7. Restart the game after a collision and try again.
+
+
+## 🎯 Purpose
+
+This project was created to explore **2D game development with Flutter and the Flame engine**, while practicing game physics, player movement, collision detection, obstacle generation, scoring, game states, and interactive game design.
+
+## 🎮 Gameplay
+
+The goal is simple: **keep the dog flying, avoid the obstacles, and get the highest score possible!** 🐶🏆
